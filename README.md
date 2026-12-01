@@ -1,5 +1,6 @@
 # Deep-Belief-Networks-in-PyTorch
 The aim of this repository is to create RBMs, EBMs and DBNs in generalized manner, so as to allow modification and variation in model types.
+<<<<<<< HEAD
 
 ### This repository has been executed and verified on 22nd September 2024 [details below!](https://github.com/AmanPriyanshu/Deep-Belief-Networks-in-PyTorch/blob/main/README.md#execution-latest-22nd-september-2024)
 
@@ -158,3 +159,5 @@ dbn.train_DBN(dataset)
 ```
 
 The above code saves the trained model through the `savefile` argument. 
+=======
+>>>>>>> 5bcffd43e1b4b448779e503636307071a175aa41
